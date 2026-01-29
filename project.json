@@ -1,0 +1,16 @@
+{
+  "name": "推开人工智能的大门的副本",
+  "description": "",
+  "version": "0.0.2",
+  "main": "main",
+  "input": "src",
+  "output": "out",
+  "schema": {
+    "url": "https://cleword.cn/modelling/surfer/schema"
+  },
+  "system": {
+    "name": "Surfer",
+    "url": "https://cleword.cn/client/surfer/#/system"
+  },
+  "cover": "https://static.cleword.cn/uploads/5895f0c1/RW-ybhuhkMm4akiqyoID5.webp.png"
+}
